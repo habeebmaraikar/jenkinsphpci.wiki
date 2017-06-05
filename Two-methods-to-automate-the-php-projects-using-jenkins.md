@@ -61,20 +61,9 @@ Now we can type "php-template" and then click ok.
 **Creating a default Jenkinsfile using Pipeline script:**
 
 Please check the below projects and look for "Jenkinsfile"
-
-**Example 1**
-
-- Project: https://Habeeb.Mohamed@git.tusisobar.com/jenkins/jenkinsci.git
-- Branch: configfiles
-
-In the above project "configfiles" branch, look for "php-project-root" directory, this directory have quick start files and folders for 
-php projects using jenkins. 
-
-**Example 2**
-- Project: https://Habeeb.Mohamed@git.tusisobar.com/jenkins/jenkins-php-test.git 
+- Project: https://github.com/habeebmaraikar/jenkinsphpci
 - Branch: dev
 
-We are prefer to use the **Method 2 - Jenkinsfile using Pipeline script**
 
 **Important Notes:**
 
