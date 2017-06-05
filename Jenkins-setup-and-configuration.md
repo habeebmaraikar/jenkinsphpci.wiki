@@ -8,9 +8,9 @@ Note: paths could be different on different installations.
 - Set git path to:
  - `git`
 - Set Gradle path to:
- - `/opt/gradle/` [Refer to Gradle installation](https://git.tusisobar.com/isobar/jenkinsci/wikis/gradle-installation)
+ - `/opt/gradle/` [Refer to Gradle installation]
 - Set Maven path to:
- - `/opt/maven/` [Refer to Maven installation](https://git.tusisobar.com/isobar/jenkinsci/wikis/maven-installation)
+ - `/opt/maven/` [Refer to Maven installation]
 - Set Docker path to:
  - `/etc/docker/`
 - Set Nodejs path to:
