@@ -14,19 +14,19 @@ Jenkins.
 
 **Install Manually:**
 
-```cd $JENKINS_HOME/jobs
+`cd $JENKINS_HOME/jobs
 mkdir php-template
 cd php-template
 wget https://raw.github.com/sebastianbergmann/php-jenkins-template/master/config.xml
 cd ..
-chown -R jenkins:jenkins php-template/```
+chown -R jenkins:jenkins php-template/`
 
 
 
 **Install using Jenkins Cli:**
 
-```curl -L https://raw.githubusercontent.com/sebastianbergmann/php-jenkins-template/master/config.xml | \
-     java -jar jenkins-cli.jar -s http://localhost:8080 create-job php-template```
+`curl -L https://raw.githubusercontent.com/sebastianbergmann/php-jenkins-template/master/config.xml | \
+     java -jar jenkins-cli.jar -s http://localhost:8080 create-job php-template`
 
         
 **After Installation:**
