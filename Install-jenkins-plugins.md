@@ -1,3 +1,6 @@
+Log in to Jenkins server
+Manage Jenkins-> Manage Plugins
+
 - `Log Parser Plugin`
 - `Static Analysis Utilities`	 
 - `Checkstyle Plug-in`	 
