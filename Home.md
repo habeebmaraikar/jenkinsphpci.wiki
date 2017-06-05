@@ -43,7 +43,7 @@ Preparing and Building a PHP Project in Jenkins:
 PHP Quality Assurance Tools:
 * https://www.sitepoint.com/8-must-have-php-quality-assurance-tools/
 
-#### Pipelines Groovy Scripts:
+## Pipelines Groovy Scripts:
 
 Jenkins with pipeline groovy script for PHP Projects:
 * https://www.sitepoint.com/re-introducing-jenkins-automated-testing-with-pipelines/
